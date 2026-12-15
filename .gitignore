@@ -1,0 +1,6 @@
+*.exe
+*.ex
+*.class
+data.txt
+request.txt
+response.txt
